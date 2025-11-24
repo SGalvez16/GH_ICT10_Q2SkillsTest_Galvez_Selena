@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://pyscript.net/releases/2025.7.3/core.css">
+    <script type="module" src="https://pyscript.net/releases/2025.7.3/core.js"></script>
+    <title>Student Club Information</title>
+        <style>
+        div {
+            background-color: beige;
+            color: black;
+            border: solid ;
+            font-size: 23px;
+            text-align: center;
+            width: 500px;
+            height: 600px;
+            justify-content: center;
+            border-radius: 20px;
+            margin: 0 auto;
+            margin-bottom: 10px;
+
+        }
+
+        .div3 {
+            background-color: beige;
+            color: black;
+            border: solid;
+            font-size: 20px;
+            text-align: left;           
+            width: 400px;                 
+            height: 310px;
+            padding: 15px;              
+            border-radius: 20px;
+            margin: 20px auto;          
+            white-space: pre-wrap;      
+            box-sizing: border-box;     
+}
+
+    </style>
+
+</head>
+<body>
+    <div class="container">
+        <h1>Student Club Information</h1>
+        <select id="clubs" onchange="sample_function(event)">
+            <option>Tennis Club</option>
+            <option>Math Club</option>
+            <option>Music Club</option>
+            <option>Debate Club</option>
+            <input type="button" py-click="sample_function" value="Display Club Information"><br>
+        </select>
+
+        <div class="div3" id="output">
+
+    </div>
+    <py-script src="main.py"></py-script>
+</body>
